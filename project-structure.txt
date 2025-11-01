@@ -1,0 +1,13 @@
+.gitignore
+eslint.config.js
+index.html
+node_modules
+package-lock.json
+package.json
+postcss.config.js
+project-structure.txt
+public
+README.md
+src
+tailwind.config.js
+vite.config.js
