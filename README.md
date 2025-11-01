@@ -1,16 +1,42 @@
-# React + Vite
+🧠 EduTrack Dashboard — Frontend Assignment & Review System
+🎯 Objective
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive, role-based dashboard for managing student assignments — built for the Joineazy Frontend Intern Task.
 
-Currently, two official plugins are available:
+🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 Deployed Project (Netlify/Vercel link)
 
-## React Compiler
+(Replace with your actual live link before submission)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🧩 Project Overview
 
-## Expanding the ESLint configuration
+EduTrack Dashboard allows students and admins (professors) to interact in a simple, intuitive assignment management system.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🧑‍🎓 Students
+
+View their list of assignments.
+
+See progress for each assignment.
+
+Mark assignments as submitted with a double-verification flow.
+
+🧑‍🏫 Admins
+
+Create and manage assignments.
+
+Attach a Google Drive submission link.
+
+View submission status for each student via progress bars.
+
+🛠️ Tech Stack
+
+⚛️ React.js — UI & logic
+
+🎨 Tailwind CSS — styling and responsive design
+
+💾 LocalStorage / Mock JSON — data simulation
+
+🧱 Component-based architecture
+
+🧩 React Hooks (useState, useEffect)
