@@ -40,3 +40,19 @@ View submission status for each student via progress bars.
 🧱 Component-based architecture
 
 🧩 React Hooks (useState, useEffect)
+## 📸 Screenshots
+
+### 🔹 Login Page
+![Login Page](./src/assets/1.png)
+
+### 🔹 Student Dashboard
+![Student Dashboard](./src/assets/2.png)
+
+### 🔹 Assignment Page
+![Assignment Page](./src/assets/3.png)
+
+### 🔹 Admin Dashboard
+![Admin Dashboard](./src/assets/4.png)
+
+### 🔹 Analytics / Progress View
+![Analytics](./src/assets/5.png)
